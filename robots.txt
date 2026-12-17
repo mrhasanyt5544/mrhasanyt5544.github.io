@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrhasanyt5544.github.io/sitemap.xml
